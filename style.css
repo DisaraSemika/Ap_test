@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+.loginbox{
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.userpfp {
+    width: 60px; /* Set the desired width */
+    height: 60px; /* Set the desired height */
+    background-image: url(img/user30.png); /* Set the path or URL of the image */
+    background-size: cover; /* Adjust the background size */
+    background-position: center; /* Adjust the background position */
+}
+
+.row.justify-content-end {
+    justify-content: flex-end !important;
+}
+
+.card {
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    border-radius: 12px;
+}
+
+.card-header {
+    border-top-left-radius: 12px !important;
+    border-top-right-radius: 12px !important;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.card-title {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+#items_summary .badge {
+    font-size: 14px;
+    padding: 8px 12px;
+    margin: 5px;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+#print_order_preview_section .alert {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+#print_order_preview_section .alert h6 {
+    color: #155724;
+}
+
+#print_order_preview_section .alert p {
+    color: #155724;
+    font-size: 14px;
+}
