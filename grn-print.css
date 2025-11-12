@@ -1,0 +1,80 @@
+/* ===== GRN Print Layout (A4) ===== */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  body {
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    color: #000;
+    background: #fff;
+  }
+
+  .grn-print-wrapper {
+    width: 190mm;
+    margin: auto;
+    page-break-after: always;
+  }
+
+  .grn-header {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .grn-header h2,
+  .grn-header h4 {
+    margin: 0;
+  }
+
+  .grn-info {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+  }
+
+  .grn-info p {
+    margin: 2px 0;
+  }
+
+  .grn-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+
+  .grn-table th,
+  .grn-table td {
+    border: 1px solid #000;
+    padding: 5px;
+    text-align: left;
+  }
+
+  .grn-table th {
+    background: #f2f2f2;
+    font-weight: bold;
+  }
+
+  .grn-summary {
+    text-align: right;
+    margin-top: 10px;
+  }
+
+  .grn-summary strong {
+    font-size: 14px;
+  }
+
+  /* Footer note */
+  .grn-footer {
+    margin-top: 15px;
+    text-align: right;
+    font-style: italic;
+    font-size: 11px;
+  }
+
+  /* Ensure each GRN prints on its own page */
+  .grn-print-wrapper:last-of-type {
+    page-break-after: auto;
+  }
+}
